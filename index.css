@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Helvetica;
+  font-size: 12px;
+  background-color: tan;
+  color: #f5f5dc;
+  padding: 20px;
+}
+
+.calculation {
+  border: #f5f5dc solid 1px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  padding: 20px;
+}
+
+.calculation input {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px;
+  margin-right: 30px;
+}
+
+p {
+  margin-top: 20px;
+}
